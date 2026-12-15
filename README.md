@@ -4,6 +4,8 @@
 
 **Try it free:** [itsjara.com](https://itsjara.com/?utm_source=github&utm_medium=showcase&utm_campaign=jara)
 
+![JARA: the homepage, then the Plans, Log, Insights and Winning recipe app screens](docs/demo.gif)
+
 > This is a showcase repo. JARA's code is private; this page shows what it does and how I built it.
 
 ## What you get
